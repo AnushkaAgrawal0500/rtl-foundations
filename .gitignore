@@ -1,0 +1,7 @@
+# Vivado & simulation artifacts
+shift_reg/rtl/shift_reg_proj/
+*.xpr
+*.jou
+*.log
+*.vcd
+sim
