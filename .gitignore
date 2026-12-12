@@ -5,3 +5,5 @@ shift_reg/rtl/shift_reg_proj/
 *.log
 *.vcd
 sim
+seq_det/sequence_det_proj/
+*_proj/
