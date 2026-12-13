@@ -7,3 +7,4 @@ shift_reg/rtl/shift_reg_proj/
 sim
 seq_det/sequence_det_proj/
 *_proj/
+fifo/rtl/fifo_synchronous/
